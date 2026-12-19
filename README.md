@@ -1,53 +1,74 @@
-# AI Engineering & Data Science Portfolio
+🇫🇷 Français | 🇬🇧 [Read in English](./README.en.md)
 
-Welcome to my Artificial Intelligence Engineering learning journey!
+# Portfolio Ingénieur IA et Data Science
 
-This repository documents my progress in Artificial Intelligence, Data Science, Machine Learning, and Deep Learning through practical exercises and real-world projects.
+Bienvenue dans mon parcours d'apprentissage en Ingénierie de l'Intelligence Artificielle !
 
-## About Me
+Ce dépôt documente ma progression en Intelligence Artificielle, Data Science, Machine Learning et Deep Learning, à travers des exercices pratiques et des projets concrets.
 
-I am an aspiring AI Engineer with an interest in:
+> **Dernière mise à jour :** décembre 2026
+> **En cours :** Module 01, Dictionnaires Python et JSON
 
-- Artificial Intelligence
-- Data Science
-- Machine Learning
-- Deep Learning
-- Generative AI
-- Cybersecurity
-- AI-powered business automation
+## À propos de moi
 
-My goal is to develop professional AI solutions for businesses and organizations, while building a career as an AI Engineer and an independent technology entrepreneur.
+Je suis un futur ingénieur IA, passionné par :
 
-## Learning Roadmap
+- l'Intelligence Artificielle
+- la Data Science
+- le Machine Learning
+- le Deep Learning
+- l'IA générative
+- la cybersécurité
+- l'automatisation d'entreprise par l'IA
 
-| Module | Topics | Status |
+Mon objectif est de développer des solutions d'IA professionnelles pour les entreprises et les organisations, tout en construisant une carrière d'ingénieur IA et d'entrepreneur indépendant dans la technologie.
+
+## Ce que je peux faire dès maintenant
+
+- Scripts d'automatisation en Python
+- Lecture, traitement et structuration de données JSON
+- Collecte de données d'audit système (voir le projet SystAudit)
+
+## Feuille de route
+
+| Module | Thèmes | Statut |
 |---|---|---|
-| 01 | Python Dictionaries and JSON | In Progress |
-| 02 | Python for Data Science | Not Started |
-| 03 | Mathematics and Statistics | Not Started |
-| 04 | Data Analysis and Visualization | Not Started |
-| 05 | Machine Learning | Not Started |
-| 06 | Deep Learning | Not Started |
-| 07 | Generative AI and LLMs | Not Started |
-| 08 | AI Engineering and Deployment | Not Started |
-| 09 | MLOps | Not Started |
-| 10 | AI for Cybersecurity | Not Started |
+| 01 | [Dictionnaires Python et JSON](./chapitre_01_python_json/) | En cours |
+| 02 | Python pour la Data Science | Prochain |
+| 03 | Mathématiques et statistiques | Prochain |
+
+<details>
+<summary>Voir les modules suivants</summary>
+
+| Module | Thèmes | Statut |
+|---|---|---|
+| 04 | Analyse et visualisation de données | Prévu |
+| 05 | Machine Learning | Prévu |
+| 06 | Deep Learning | Prévu |
+| 07 | IA générative et LLM | Prévu |
+| 08 | Ingénierie IA et déploiement | Prévu |
+| 09 | MLOps | Prévu |
+| 10 | IA pour la cybersécurité | Prévu |
+
+</details>
 
 ## Technologies
 
+**Utilisées actuellement**
+
 - Python
-- NumPy
-- Pandas
-- SQL
-- PostgreSQL
+- Git et GitHub
+
+**À apprendre ensuite**
+
+- NumPy, Pandas
+- SQL, PostgreSQL
 - Scikit-learn
 - PyTorch
-- Django
-- FastAPI
+- Django, FastAPI
 - Docker
-- Git and GitHub
 
-## Repository Structure
+## Structure du dépôt
 
 ```text
 ingenieur-ia/
@@ -61,39 +82,54 @@ ingenieur-ia/
 ├── projets/
 │   └── sysaudit_json.py
 │
-└── README.md
+├── README.md
+└── README.en.md
 ```
 
-## Featured Project
+## Démarrage rapide
+
+```bash
+git clone https://github.com/augustinkoyo1997-stack/ingenieur-ia.git
+cd ingenieur-ia
+python chapitre_01_python_json/json_demo.py
+```
+
+## Projet phare
 
 ### SystAudit Intelligent
 
-My long-term objective is to integrate Artificial Intelligence into SystAudit, a cybersecurity auditing platform.
+Mon objectif à long terme est d'intégrer l'Intelligence Artificielle dans SystAudit, une plateforme d'audit de cybersécurité.
 
-Planned capabilities:
+**État actuel :** collecte de données d'audit au format JSON (`projets/sysaudit_json.py`).
 
-- Intelligent security analysis.
-- Windows vulnerability detection.
-- Security anomaly detection.
-- Predictive risk analysis.
-- AI-powered security recommendations.
+**Fonctionnalités prévues :**
 
-## Professional Objectives
+- Analyse de sécurité intelligente
+- Détection de vulnérabilités Windows
+- Détection d'anomalies de sécurité
+- Analyse prédictive des risques
+- Recommandations de sécurité assistées par l'IA
 
-- Develop strong AI engineering skills.
-- Build practical and production-ready AI applications.
-- Create a professional portfolio.
-- Work with international companies.
-- Provide AI and automation services to businesses.
+## Objectifs professionnels
 
-## Learning Philosophy
+- Acquérir de solides compétences en ingénierie IA.
+- Construire des applications d'IA pratiques et prêtes pour la production.
+- Créer un portfolio professionnel.
+- Travailler avec des entreprises internationales.
+- Proposer des services d'IA et d'automatisation aux entreprises.
 
-Learn by doing.
+## Philosophie d'apprentissage
 
-Every module includes theoretical explanations, practical exercises, programming challenges, and real-world projects.
+Apprendre en pratiquant.
 
----
+Chaque module comprend des explications théoriques, des exercices pratiques, des défis de programmation et des projets concrets.
 
-**Continuous Learning | Artificial Intelligence | Data Science | Cybersecurity**
+## Contact
 
-*Building intelligent solutions, one project at a time.*
+- GitHub : [@augustinkoyo1997-stack](https://github.com/augustinkoyo1997-stack)
+- LinkedIn : [Augustin Koyo](https://www.linkedin.com/in/augustin-koyo-a03)
+- E-mail : [augustinkoyo46@gmail.com](mailto:augustinkoyo46@gmail.com)
+
+**Apprentissage continu | Intelligence Artificielle | Data Science | Cybersécurité**
+
+*Construire des solutions intelligentes, un projet à la fois.*
